@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.env
+
+*.tif
+*.tiff
+*.img
+data/raw/
+
+output/
+
+.DS_Store
+Thumbs.db
