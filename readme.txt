@@ -1,1 +1,1 @@
-Miftah Tristsiyanti Suryo (25/556698/SV/25991)
+mempelajari cara memanajemen proyek dalam git dan github
