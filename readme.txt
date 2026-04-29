@@ -1,1 +1,1 @@
-mempelajari cara memanajemen proyek dalam git dan github
+menambahkan satu kalimat baru
